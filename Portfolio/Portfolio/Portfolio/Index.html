@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashish — UI/UX Designer</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav>
+    <a href="#" class="nav-logo">Ashish.</a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav-resume">Let's Talk ↗</a>
+  </nav>
+
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section style="padding: 0;">
+    <div class="hero">
+
+      <!-- Text side -->
+      <div class="hero-text fade-up">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name"><em>Ashish.</em></h1>
+        <p class="hero-role">UI/UX Designer</p>
+        <p class="hero-location">Based In India.</p>
+        <p class="hero-bio">
+          I craft intuitive, visually compelling digital experiences — bridging
+          the gap between user needs and business goals through thoughtful
+          design and clean aesthetics.
+        </p>
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/ashish-singh-13b112246/" target="_blank" class="social-btn"
+            title="LinkedIn">in</a>
+          <a href="https://github.com/Aashish-00" target="_blank" class="social-btn"><i class="bi bi-github"></i></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ashunegi0705@gmail.com" target="_blank"
+            class="social-btn" title="Email">
+            @
+          </a>
+        </div>
+      </div>
+
+      <!-- Illustration side -->
+      <div class="hero-illustration fade-up" style="transition-delay: 0.2s;">
+        <svg viewBox="0 0 340 340" xmlns="http://www.w3.org/2000/svg">
+          <!-- Chair base -->
+          <ellipse cx="170" cy="290" rx="60" ry="12" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1" />
+          <line x1="140" y1="288" x2="125" y2="310" stroke="#2a2a2a" stroke-width="3" />
+          <line x1="200" y1="288" x2="215" y2="310" stroke="#2a2a2a" stroke-width="3" />
+          <line x1="155" y1="290" x2="155" y2="312" stroke="#2a2a2a" stroke-width="2" />
+          <line x1="185" y1="290" x2="185" y2="312" stroke="#2a2a2a" stroke-width="2" />
+          <!-- Body -->
+          <path d="M145 200 Q130 230 130 260 Q140 278 170 278 Q200 278 210 260 Q210 230 195 200 Z" fill="#f0ece4" />
+          <path
+            d="M145 210 Q132 240 132 265 Q142 278 170 278 Q198 278 208 265 Q208 240 195 210 L185 205 Q170 215 155 205 Z"
+            fill="#1e1e1e" />
+          <path d="M155 205 Q162 220 170 215 Q178 220 185 205" fill="none" stroke="#c8a96e" stroke-width="1.5" />
+          <!-- Neck + Head -->
+          <rect x="163" y="178" width="14" height="22" rx="4" fill="#e8d4b8" />
+          <ellipse cx="170" cy="162" rx="32" ry="36" fill="#e8d4b8" />
+          <path
+            d="M138 152 Q140 125 155 118 Q165 112 175 112 Q195 112 200 130 Q204 145 202 158 Q196 138 185 132 Q175 128 165 132 Q152 138 148 155 Z"
+            fill="#1e1e1e" />
+          <ellipse cx="138" cy="165" rx="6" ry="9" fill="#e0c9a8" />
+          <!-- Face -->
+          <ellipse cx="158" cy="165" rx="4" ry="5" fill="#1e1e1e" />
+          <ellipse cx="182" cy="165" rx="4" ry="5" fill="#1e1e1e" />
+          <path d="M160 179 Q170 186 180 179" fill="none" stroke="#c0906a" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M154 158 Q158 155 163 157" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" />
+          <path d="M177 157 Q182 155 186 158" fill="none" stroke="#1e1e1e" stroke-width="2" stroke-linecap="round" />
+          <!-- Left arm + tablet -->
+          <path d="M145 215 Q122 228 112 248" fill="none" stroke="#2a2a2a" stroke-width="8" stroke-linecap="round" />
+          <rect x="85" y="240" width="55" height="38" rx="4" fill="#141414" stroke="#c8a96e" stroke-width="1.5" />
+          <rect x="89" y="244" width="47" height="30" rx="2" fill="#1a1a1a" />
+          <rect x="93" y="248" width="15" height="2" rx="1" fill="#c8a96e" opacity="0.8" />
+          <rect x="93" y="253" width="25" height="1.5" rx="0.75" fill="#444" />
+          <rect x="93" y="257" width="20" height="1.5" rx="0.75" fill="#444" />
+          <circle cx="120" cy="260" r="6" fill="none" stroke="#c8a96e" stroke-width="1" />
+          <!-- Right arm + pen -->
+          <path d="M195 215 Q218 230 224 253" fill="none" stroke="#2a2a2a" stroke-width="8" stroke-linecap="round" />
+          <rect x="218" y="253" width="4" height="18" rx="2" fill="#c8a96e" transform="rotate(20, 220, 260)" />
+          <!-- Floating UI wireframes -->
+          <g opacity="0.18">
+            <rect x="60" y="70" width="80" height="55" rx="3" fill="none" stroke="#c8a96e" stroke-width="1" />
+            <rect x="65" y="75" width="30" height="20" rx="2" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="100" y="75" width="35" height="8" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="100" y="87" width="25" height="4" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="65" y="100" width="70" height="4" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="65" y="108" width="50" height="4" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+          </g>
+          <g opacity="0.15">
+            <rect x="200" y="55" width="90" height="65" rx="3" fill="none" stroke="#c8a96e" stroke-width="1" />
+            <circle cx="230" cy="80" r="15" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="250" y="70" width="32" height="6" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="250" y="80" width="22" height="4" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="210" y="100" width="72" height="4" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+            <rect x="210" y="108" width="55" height="4" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8" />
+          </g>
+          <!-- Dotted connection lines -->
+          <line x1="140" y1="100" x2="155" y2="162" stroke="#c8a96e" stroke-width="0.5" stroke-dasharray="3,4"
+            opacity="0.2" />
+          <line x1="205" y1="95" x2="190" y2="158" stroke="#c8a96e" stroke-width="0.5" stroke-dasharray="3,4"
+            opacity="0.2" />
+        </svg>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SKILLS
+       ============================================================ -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title fade-up">My <strong>Skills</strong></h2>
+
+      <div class="skills-grid fade-up">
+
+
+        <div class="skill-card featured">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M15.332 8.668a3.333 3.333 0 0 0 0-6.663H8.668a3.333 3.333 0 0 0 0 6.663 3.333 3.333 0 0 0 0 6.665h.01A3.333 3.333 0 1 0 12 19.665v-3.332h3.332a3.333 3.333 0 0 0 0-6.665z" />
+            </svg>
+          </div>
+          <span class="skill-name">Figma</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="2" />
+              <path d="M9 9h6M9 12h6M9 15h4" />
+            </svg>
+          </div>
+          <span class="skill-name">UI Design</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="3" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14" />
+            </svg>
+          </div>
+          <span class="skill-name">UX Research</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+          </div>
+          <span class="skill-name">HTML / CSS</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+            </svg>
+          </div>
+          <span class="skill-name">Wireframing</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <path d="M8 21h8M12 17v4" />
+            </svg>
+          </div>
+          <span class="skill-name">Prototyping</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="18" cy="5" r="3" />
+              <circle cx="6" cy="12" r="3" />
+              <circle cx="18" cy="19" r="3" />
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+            </svg>
+          </div>
+          <span class="skill-name">User Flows</span>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path
+                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+            </svg>
+          </div>
+          <span class="skill-name">Design Systems</span>
+        </div>
+      </div>
+      </div>
+      </section>
+
+
+      <!-- ============================================================
+       EXPERIENCE
+       ============================================================ -->
+      <section id="experience">
+        <div class="container">
+          <h2 class="section-title fade-up">My <strong>Experience</strong></h2>
+
+          <div class="exp-list">
+
+            <!-- Sharnex Internship -->
+            <div class="exp-card fade-up">
+              <div class="exp-header">
+                <div class="exp-company">
+                  <div class="exp-logo">SX</div>
+                  <div>
+                    <div class="exp-role">UI/UX Design Intern — Sharnex</div>
+                    <div class="exp-location">Noida, Uttar Pradesh</div>
+                  </div>
+                </div>
+                <span class="exp-date">2024 – 2025</span>
+              </div>
+              <p class="exp-desc">
+                Worked on the design and interface of a <strong>Student Management System</strong> —
+                designing intuitive dashboards, data-heavy screens, and user workflows for academic
+                administrators. Collaborated with developers to translate wireframes into pixel-perfect,
+                functional UI. Focused on accessibility, clarity, and reducing cognitive load for
+                non-technical users.
+              </p>
+            </div>
+
+            <!-- BCA -->
+            <div class="exp-card fade-up">
+              <div class="exp-header">
+                <div class="exp-company">
+                  <div class="exp-logo">AC</div>
+                  <div>
+                    <div class="exp-role">BCA Graduate — Academic Projects</div>
+                    <div class="exp-location">Dehradun, Uttarakhand</div>
+                  </div>
+                </div>
+                <span class="exp-date">2021 – 2024</span>
+              </div>
+              <p class="exp-desc">
+                Completed a Bachelor of Computer Applications with a focus on interface design and web
+                development. Built a strong foundation in design thinking, user-centered approaches, and
+                front-end technologies — delivering academic projects that combined technical execution
+                with visual polish.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ============================================================
+       PROJECTS
+       ============================================================ -->
+      <section id="projects">
+        <div class="container">
+          <h2 class="section-title fade-up">My <strong>Projects</strong></h2>
+
+          <div class="projects-list">
+
+            <!-- ── PROJECT 1: Student Management System ───────────── -->
+            <div class="project-row fade-up">
+
+              <div class="project-info">
+                <div class="project-number">01</div>
+                <h3 class="project-title">Student Management System</h3>
+                <p class="project-desc">
+                  A comprehensive admin dashboard designed for educational institutions. Built during my
+                  internship at Sharnex, the system streamlines student records, attendance tracking, and
+                  report generation — with a clean, data-dense UI that reduces friction for non-technical
+                  administrators.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Figma</span>
+                  <span class="project-tag">Dashboard</span>
+                  <span class="project-tag">HTML / CSS</span>
+                </div>
+                <a href="https://www.figma.com/design/tdHO69Oscc5pHTyTuMxtm3/EduSphere?node-id=0-1&t=6c7Q432U3jvrsAj8-1"
+                  target="_blank" rel="noopener" class="project-link">View Project ↗</a>
+              </div>
+
+              <div class="project-image">
+                <img src="assets/images/sharnex-dashboard.png" alt="Sharnex Student Management System">
+              </div>
+
+            </div>
+
+
+            <!-- ── PROJECT 2: Bloom & Co ──────────────────────────── -->
+            <div class="project-row reverse fade-up">
+
+              <div class="project-image">
+                <img src="assets/images/project 2.png" alt="">
+              </div>
+
+              <div class="project-info">
+                <div class="project-number">02</div>
+                <h3 class="project-title">Bloom & Co — Florist E-commerce</h3>
+                <p class="project-desc">
+                  A concept e-commerce platform for an artisan florist. Designed with an earthy, botanical
+                  aesthetic — focusing on immersive product discovery. The brief called for warmth and organic feel
+                  without
+                  losing sophistication.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">E-commerce</span>
+
+                  <span class="project-tag">Figma</span>
+
+                </div>
+                <a href="https://www.figma.com/design/1EWLs5rOxHB9y8EHzSgGes/Florist-E-commerce?node-id=0-1&t=89pMMmDODprCb40W-1"
+                  target="_blank" rel="noopener" class="project-link">View Project ↗</a>
+              </div>
+
+            </div>
+
+          </div><!-- /projects-list -->
+        </div>
+      </section>
+
+
+      <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+      <section id="about">
+        <div class="container">
+          <div class="about-grid">
+
+            <div class="about-illustration fade-up">
+              <svg viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="140" cy="230" r="55" fill="#1a1a1a" opacity="0.3" />
+                <path d="M115 165 Q100 195 100 225 Q108 240 140 240 Q172 240 180 225 Q180 195 165 165 Z"
+                  fill="#f0ece4" />
+                <path
+                  d="M115 175 Q102 200 102 228 Q110 240 140 240 Q170 240 178 228 Q178 200 165 175 L158 172 Q140 182 122 172 Z"
+                  fill="#1e1e1e" />
+                <path d="M115 185 Q90 195 82 215 Q80 228 90 232" fill="none" stroke="#1e1e1e" stroke-width="10"
+                  stroke-linecap="round" />
+                <path d="M165 185 Q190 195 198 215 Q200 228 190 232" fill="none" stroke="#1e1e1e" stroke-width="10"
+                  stroke-linecap="round" />
+                <path d="M82 215 Q105 198 120 210" fill="none" stroke="#e0c9a8" stroke-width="8"
+                  stroke-linecap="round" />
+                <rect x="133" y="143" width="14" height="22" rx="4" fill="#e8d4b8" />
+                <ellipse cx="140" cy="128" rx="30" ry="34" fill="#e8d4b8" />
+                <path
+                  d="M110 118 Q112 93 126 88 Q136 82 145 82 Q163 84 167 100 Q171 114 168 125 Q163 107 152 102 Q142 98 132 102 Q120 108 116 120 Z"
+                  fill="#1e1e1e" />
+                <ellipse cx="110" cy="130" rx="5" ry="8" fill="#e0c9a8" />
+                <ellipse cx="128" cy="132" rx="4" ry="4.5" fill="#1e1e1e" />
+                <ellipse cx="152" cy="132" rx="4" ry="4.5" fill="#1e1e1e" />
+                <circle cx="130" cy="130" r="1.2" fill="white" opacity="0.6" />
+                <circle cx="154" cy="130" r="1.2" fill="white" opacity="0.6" />
+                <path d="M130 146 Q140 152 150 146" fill="none" stroke="#c0906a" stroke-width="1.5"
+                  stroke-linecap="round" />
+                <path d="M123 124 Q128 121 133 123" fill="none" stroke="#1e1e1e" stroke-width="2"
+                  stroke-linecap="round" />
+                <path d="M147 123 Q152 121 157 124" fill="none" stroke="#1e1e1e" stroke-width="2"
+                  stroke-linecap="round" />
+                <circle cx="195" cy="70" r="30" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1" />
+                <circle cx="172" cy="95" r="8" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1" />
+                <circle cx="162" cy="108" r="5" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1" />
+                <rect x="178" y="52" width="34" height="24" rx="2" fill="none" stroke="#c8a96e" stroke-width="1"
+                  opacity="0.7" />
+                <rect x="181" y="55" width="10" height="8" rx="1" fill="none" stroke="#c8a96e" stroke-width="0.8"
+                  opacity="0.5" />
+                <rect x="194" y="56" width="15" height="4" rx="0.5" fill="none" stroke="#c8a96e" stroke-width="0.8"
+                  opacity="0.5" />
+                <rect x="181" y="67" width="28" height="4" rx="0.5" fill="none" stroke="#c8a96e" stroke-width="0.8"
+                  opacity="0.5" />
+              </svg>
+            </div>
+
+            <div class="about-text fade-up">
+              <h2>About <strong>Me</strong></h2>
+              <p>
+                I'm Ashish — a UI/UX designer from Dehradun with a BCA background and a genuine passion
+                for the craft of interface design. I believe that great design isn't just how something
+                looks, but how it thinks and feels to the person using it.
+              </p>
+              <p>
+                During my internship at Sharnex in Noida, I worked on a Student Management System —
+                learning to design for real users with real constraints. That experience taught me the
+                value of research, iteration, and designing for clarity over aesthetics alone.
+              </p>
+              <p>
+                When I'm not designing, I'm studying senior-level design work, building portfolio
+                projects, and developing a visual language that's distinctly mine. I'm actively looking
+                for opportunities to grow as a designer and contribute to meaningful products.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+      <section id="contact">
+        <div class="container">
+          <div class="contact-grid">
+
+            <!-- Form -->
+            <div class="contact-form-wrap fade-up">
+              <form class="contact-form" id="contact-form">
+                <input type="text" name="user_name" placeholder="Your Name" required>
+
+                <input type="email" name="user_email" placeholder="Email" required>
+
+                <input type="url" name="user_website" placeholder="Your Website (optional)">
+
+                <textarea name="message" placeholder="How can I help?" required></textarea>
+
+                <button type="submit" class="btn-submit">
+                  Get In Touch
+                </button>
+              </form>
+
+              <div class="contact-socials">
+                <a href="https://www.linkedin.com/in/ashish-singh-13b112246/" target="_blank" class="social-btn"
+                  title="LinkedIn">in</a>
+                <a href="https://github.com/Aashish-00" class="social-btn" title="GitHub"><i
+                    class="bi bi-github"></i></a>
+              </div>
+            </div>
+
+            <!-- CTA copy -->
+            <div class="contact-right fade-up">
+              <h2>Let's <em>talk</em> for<br>Something special</h2>
+              <p>
+                I use design as a tool to unleash creativity — to create high-engaging, user-friendly,
+                and memorable digital experiences.
+              </p>
+              <div class="contact-detail">
+                <a href="mailto:ashunegi0705@gmail.com">ashunegi0705@gmail.com</a>
+                <a href="tel:+917466845663">+917466845663</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+      <footer>
+        <p>Designed &amp; built by Ashish &nbsp;·&nbsp; 2026</p>
+      </footer>
+
+
+      <!-- JavaScript -->
+      <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+      <script src="js/main.js"></script>
+</body>
+
+</html>
